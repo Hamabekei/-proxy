@@ -1,0 +1,20 @@
+{
+  "name": "cors-proxy-server",
+  "version": "1.0.0",
+  "description": "CORS回避用のシンプルなAPIプロキシサーバー",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["cors", "proxy", "express", "api"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express-rate-limit": "^7.4.0"
+  }
+}
